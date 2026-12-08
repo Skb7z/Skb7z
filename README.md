@@ -1,6 +1,4 @@
-# Ahammed 
-
-<h1 align="center">Hi, I'm Sakib 👋</h1>
+<h1 align="center">Hi, I'm Sakib Ahammed 👋</h1>
 
 <p align="center">
   Learning to code • Building Android apps • Growing every day
