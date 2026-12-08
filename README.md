@@ -1,7 +1,7 @@
 <h1 align="center">Sakib Ahammed</h1>
 
 <p align="center">
-  <b>Aspiring Software Developer</b> • Learning, Building & Exploring Technology
+  <b>Self-taught Coder</b> • Learning by Building
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ## 👋 About Me
 
-I'm a self-taught learner passionate about technology and software development. I enjoy building things, solving problems, and learning something new every day. I'm exploring different areas of programming to find and grow my strengths.
+I'm a self-taught learner passionate about technology. I enjoy building things, solving problems, and picking up new skills every day. I'm exploring different areas of programming just for the love of learning.
 
 ---
 
@@ -51,9 +51,9 @@ I'm a self-taught learner passionate about technology and software development. 
 
 ## 🎯 Goals
 
-- Become a skilled, well-rounded developer
+- Keep learning new skills every day
 - Build useful projects and share them here
-- Contribute to open source in the future
+- Explore different areas of technology
 
 ---
 
